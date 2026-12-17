@@ -1,0 +1,10 @@
+# controle : a disorder 0, CHORUS / FLANGE / GLITCH doivent sortir EXACTEMENT le son sec
+# (mettre disorder a 0, puis choisir l'algo sur la 2e vue de FX)
+300 btn 2
+400 enc 3 -17
+500 btn 2
+600 enc 3 1
+700 btn 2
+800 keys 256
+1800 keys 0
+2300 end

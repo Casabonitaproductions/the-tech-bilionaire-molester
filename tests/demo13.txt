@@ -1,0 +1,25 @@
+300 btn 2
+400 enc 2 -12
+600 keys 4
+1500 keys 0
+1800 enc 2 16
+2000 keys 4
+2900 keys 0
+3200 enc 2 16
+3400 keys 4
+4300 keys 0
+4600 btn 8
+4800 keys 4
+5700 keys 0
+6000 btn 2
+6200 enc 5 32
+6400 keys 4
+7600 keys 0
+8600 keys 4
+9800 keys 0
+10200 enc 2 -30
+10400 keys 4
+11400 keys 0
+11800 btn 8
+12000 shot
+12400 end

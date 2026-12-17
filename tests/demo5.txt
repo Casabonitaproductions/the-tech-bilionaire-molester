@@ -1,0 +1,26 @@
+300 keys 1
+700 keys 3
+1100 keys 7
+1800 keys 6
+2400 keys 4
+3000 keys 0
+3400 btn 8
+3600 enc 2 -36
+3700 enc 3 32
+3900 keys 4
+4200 enc 2 2
+4350 enc 2 2
+4500 enc 2 2
+4650 enc 2 2
+4800 enc 2 2
+4950 enc 2 2
+5100 enc 2 2
+5250 enc 2 2
+5400 enc 2 3
+5550 enc 2 3
+5700 enc 2 3
+5850 enc 2 3
+6300 keys 0
+6600 btn 12
+12000 btn 12
+12500 end

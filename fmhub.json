@@ -1,0 +1,11 @@
+{
+  "what": "A noise-drenched groovebox for the FM-1: a sampler with 15 hits, a sub synth, six distortion circuits, four reverbs, a GLITCH slicer, two LFOs and a sequencer (up to 128 steps) saved with each of 15 presets. Push VIOLENCE and the face on screen rots.",
+  "displayname": "Industrial Machine",
+  "author": "Romain Deceuninck",
+  "kinds": [
+    "synth"
+  ],
+  "image": "docs/card.png",
+  "color": "#5DB8FF",
+  "sounds": "own"
+}

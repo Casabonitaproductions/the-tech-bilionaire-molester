@@ -1,0 +1,27 @@
+# demo 9.9.7 : corrections du sequenceur
+# 1. le pas 5, jamais joue, recoit une note au K3
+300 btn 11
+800 enc 3 4
+1200 enc 4 2
+1600 enc 4 3
+# 2. menu K4 -> CLEAN
+2100 enc 5 1
+2400 btn 13
+# 3. menu K4 -> A.I ME : fondamentale, mode, duree
+2800 enc 5 2
+3200 btn 13
+3500 enc 5 5
+3900 btn 13
+4200 enc 5 1
+4500 btn 13
+4800 enc 5 4
+5200 btn 13
+# 4. lecture
+5600 btn 12
+10500 btn 12
+# 5. menu K4 -> SAVE dans le slot 03
+11000 enc 5 3
+11400 btn 13
+11700 enc 5 2
+12100 btn 13
+12500 end

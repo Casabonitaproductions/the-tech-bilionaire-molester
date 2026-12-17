@@ -1,0 +1,42 @@
+# 1 MAIN au demarrage (nom de patch)
+300 shot
+# 2 page sequenceur, grand nombre
+600 btn 11
+900 shot
+# 3 LEN a 32 (K1, 16 crans), puis on ecrit quatre pas
+1200 enc 2 16
+1500 shot
+1800 keys 256
+1900 keys 0
+2000 keys 1024
+2100 keys 0
+2200 keys 4096
+2300 keys 0
+2400 keys 32768
+2500 keys 0
+2600 shot
+# 4 lecture / arret
+2800 btn 12
+3400 shot
+3700 btn 12
+# 5 page GLO
+4200 btn 7
+4500 shot
+# 6 mode excuses (K2) puis retour MAIN : le chat occupe l'ecran
+4800 enc 3 1
+5100 btn 7
+5400 shot
+# 7 une touche : gueule ouverte + coeurs
+5700 keys 256
+5800 shot
+6000 keys 0
+6250 shot
+# 8 retour GLO, extinction du chat, puis carte Instagram (K4)
+6600 btn 7
+6900 enc 3 1
+7200 enc 5 1
+7600 shot
+# 9 retour MAIN
+8200 btn 8
+8600 shot
+9000 end

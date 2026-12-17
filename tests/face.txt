@@ -1,0 +1,10 @@
+300 shot
+800 btn 2
+1000 enc 2 16
+1400 btn 8
+1700 shot
+2100 btn 2
+2300 enc 2 16
+2700 btn 8
+3000 shot
+3400 end

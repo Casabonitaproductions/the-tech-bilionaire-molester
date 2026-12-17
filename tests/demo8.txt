@@ -1,0 +1,14 @@
+300 enc 6 7
+600 keys 4
+1600 keys 0
+1800 enc 6 -6
+2000 keys 4
+3000 keys 0
+3200 keys 8
+4000 keys 0
+4200 enc 6 -1
+4600 keys 4
+6400 keys 0
+6800 btn 12
+10500 btn 12
+11000 end

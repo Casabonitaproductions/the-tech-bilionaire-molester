@@ -1,0 +1,95 @@
+{
+ "title": "INDUSTRIAL MACHINE",
+ "samples": [
+  {
+   "key": "01_TITAN",
+   "label": "TITAN",
+   "cat": "metal",
+   "name": "TITAN"
+  },
+  {
+   "key": "02_ANVIL",
+   "label": "ANVIL",
+   "cat": "metal",
+   "name": "ANVIL"
+  },
+  {
+   "key": "03_BELL",
+   "label": "BELL",
+   "cat": "metal",
+   "name": "BELL"
+  },
+  {
+   "key": "04_IRON",
+   "label": "IRON",
+   "cat": "metal",
+   "name": "IRON"
+  },
+  {
+   "key": "05_SHEET",
+   "label": "SHEET",
+   "cat": "metal",
+   "name": "SHEET"
+  },
+  {
+   "key": "06_SLAM",
+   "label": "SLAM",
+   "cat": "perc",
+   "name": "SLAM"
+  },
+  {
+   "key": "07_CLAP",
+   "label": "CLAP",
+   "cat": "perc",
+   "name": "CLAP"
+  },
+  {
+   "key": "08_CHOIR",
+   "label": "CHOIR",
+   "cat": "voice",
+   "name": "CHOIR"
+  },
+  {
+   "key": "09_MONSTER",
+   "label": "MONSTER",
+   "cat": "voice",
+   "name": "MONSTER"
+  },
+  {
+   "key": "10_SCREAM",
+   "label": "SCREAM",
+   "cat": "voice",
+   "name": "SCREAM"
+  },
+  {
+   "key": "11_HOWL",
+   "label": "HOWL",
+   "cat": "voice",
+   "name": "HOWL"
+  },
+  {
+   "key": "12_YELL",
+   "label": "YELL",
+   "cat": "voice",
+   "name": "YELL"
+  },
+  {
+   "key": "13_RADIO",
+   "label": "RADIO",
+   "cat": "voice",
+   "name": "RADIO"
+  },
+  {
+   "key": "14_WEIRD",
+   "label": "WEIRD",
+   "cat": "voice",
+   "name": "WEIRD"
+  },
+  {
+   "key": "15_GROAN",
+   "label": "GROAN",
+   "cat": "voice",
+   "name": "GROAN"
+  }
+ ]
+}

@@ -1,0 +1,59 @@
+# demo 9.9.6 : disorder, sequenceur, mode excuses
+# 1. MAIN : le patch 1 s'appelle Social Machine
+200 keys 256
+600 keys 0
+800 keys 2048
+1200 keys 0
+# 2. FX : chorus choisi, disorder au reglage du patch -> le chorus s'entend
+1500 btn 2
+1700 btn 2
+1900 enc 3 1
+2100 btn 2
+2300 keys 256
+2700 keys 0
+# 3. disorder a ZERO -> le chorus disparait completement (son sec)
+3000 enc 3 -17
+3200 keys 256
+3600 keys 0
+# 4. disorder remonte -> le chorus revient
+3900 enc 3 12
+4100 keys 256
+4500 keys 0
+# 5. sequenceur : 8 pas, un riff
+4800 btn 11
+5100 enc 2 -8
+5300 keys 1
+5400 keys 0
+5500 keys 1
+5600 keys 0
+5700 keys 8
+5800 keys 0
+5900 keys 1
+6000 keys 0
+6100 keys 128
+6200 keys 0
+6300 keys 1
+6400 keys 0
+6500 keys 1024
+6600 keys 0
+6700 keys 8
+6800 keys 0
+# 6. lecture
+7100 btn 12
+11000 btn 12
+# 7. mode excuses : le chat
+11400 btn 7
+11700 enc 3 1
+12000 btn 7
+12300 keys 256
+12400 keys 0
+12550 keys 1024
+12650 keys 0
+12800 keys 4096
+12900 keys 0
+13200 btn 7
+# 8. la voix qui hurle
+13500 enc 4 1
+# 9. la carte Instagram
+15800 enc 5 1
+17600 end
