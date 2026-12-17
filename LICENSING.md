@@ -32,9 +32,9 @@ the GPL. It marks Dinghy itself; a fork uses its own logo.
 "Felucca" and "Hügelton Instruments" are names of Hügelton Instruments; "M-VAVE", "FM-1", "SMK-37" and "MKE-P37"
 belong to their owners. Dinghy is not made or endorsed by them.
 
-## Industrial Machine (this fork)
+## The tech Bilionaire molester (this fork)
 
-Industrial Machine is a fork of Dinghy by zvenson. The platform files above keep their
+The tech Bilionaire molester is a fork of Dinghy by zvenson. The platform files above keep their
 original authors and licence (GPL-3.0-only). Added or rewritten in this fork, also under
 GPL-3.0-only:
 

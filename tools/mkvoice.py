@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""mp3/wav -> tableau C 16 bits mono 22,05 kHz pour le firmware INDUSTRIAL MACHINE.
+"""mp3/wav -> tableau C 16 bits mono 22,05 kHz pour le firmware THE TECH BILIONAIRE MOLESTER.
 
     tools/mkvoice.py assets/dont_touch.mp3 firmware/gen/dont_touch.h vc_touch [--name TOUCH]
 

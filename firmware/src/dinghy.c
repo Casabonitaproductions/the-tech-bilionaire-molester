@@ -1,5 +1,5 @@
 /* SPDX-License-Identifier: GPL-3.0-only */
-/* INDUSTRIAL MACHINE — prototype 0.9
+/* THE TECH BILIONAIRE MOLESTER — prototype 0.9
  * Deux moteurs : un calque de sample boucle + un calque de synthese (2 osc, filtre
  * echelle Moog, 2 enveloppes) et un etage de bruit. Quatre pages, chacune sur deux vues.
  *

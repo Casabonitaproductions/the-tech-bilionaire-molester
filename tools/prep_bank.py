@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Prepare the INDUSTRIAL MACHINE sample bank from CC0 source material.
+"""Prepare THE TECH BILIONAIRE MOLESTER sample bank from CC0 source material.
 
 Each source recording gets a small tone shape (gentle bass lift, soft treble
 cut, 30 Hz high-pass) and a very light early-reflection reverb, then is
@@ -48,7 +48,7 @@ def main():
     out = Path(sys.argv[1]).resolve()
     src = Path(sys.argv[2]).resolve() if len(sys.argv) > 2 else (HERE.parent / "bank_src").resolve()
     out.mkdir(parents=True, exist_ok=True)
-    sel = {"title": "INDUSTRIAL MACHINE", "samples": []}
+    sel = {"title": "THE TECH BILIONAIRE MOLESTER", "samples": []}
     for i, (name, cat, rel, start, length) in enumerate(PLAN, 1):
         s = src / rel
         if not s.exists():

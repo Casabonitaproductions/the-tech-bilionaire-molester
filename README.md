@@ -1,10 +1,10 @@
-# Industrial Machine
+# The tech Bilionaire molester
 
 **A noise-drenched groovebox firmware for the M-VAVE FM-1.**
 
-![Industrial Machine — main screen](docs/card.png)
+![The tech Bilionaire molester — main screen](docs/card.png)
 
-Industrial Machine turns the pocket FM-1 (~67 $) into a small industrial machine: a
+The tech Bilionaire molester turns the pocket FM-1 (~67 $) into a noise-drenched industrial machine: a
 sample engine loaded with 15 hits and voices, a sub synth, six distortion circuits, four
 reverbs, a GLITCH slicer, two LFOs and a step sequencer saved with each of 15 presets.
 Push the VIOLENCE macro and the portrait behind the interface rots with it.
@@ -24,14 +24,14 @@ Push the VIOLENCE macro and the portrait behind the interface rots with it.
 
 ## Install
 
-The easy way: on [The Firmware Hub](https://thefirmwarehub.com/), find **Industrial
-Machine** and press Install (one click over USB-MIDI; the update loader inside the
+The easy way: on [The Firmware Hub](https://thefirmwarehub.com/), find **The tech Bilionaire
+molester** and press Install (one click over USB-MIDI; the update loader inside the
 package lets you leave it for any other FM-1 firmware).
 
 By hand, from a release:
 
 ```bash
-python3 tools/fm1_install.py industrial-machine-9.9.7.fwsc
+python3 tools/fm1_install.py the-tech-bilionaire-molester-9.9.7.fwsc
 ```
 
 On Linux, the account running the installer must be able to write the ALSA sequencer
@@ -62,12 +62,12 @@ sh tests/run_host.sh tests/demo.txt         # render a scripted session to WAV +
 ## Identity
 
 Package identity: **FM-1_1994** (the FM-1 answers to MIDI identity requests with it).
-Update loader screen name: INDUSTRIAL. Flash support: Puya P25Q80 (`0x856014`) and
+Update loader screen name: MOLESTER. Flash support: Puya P25Q80 (`0x856014`) and
 UC25HQ80 (`0xB36014`, units sold since autumn 2026).
 
 ## Credits and licence
 
-Industrial Machine is a fork of [Dinghy](https://github.com/zvenson/dinghy) by zvenson,
+The tech Bilionaire molester is a fork of [Dinghy](https://github.com/zvenson/dinghy) by zvenson,
 itself built on the platform of [Felucca](https://github.com/hugelton/Felucca) by Leo
 Kuroshita (Hügelton Instruments) with SLOOP's changes. Those parts stay under
 **GPL-3.0-only**; see `LICENSE` and `LICENSING.md` for the full attribution table.

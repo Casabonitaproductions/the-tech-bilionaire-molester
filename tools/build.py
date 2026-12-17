@@ -59,7 +59,7 @@ BOARD_PREFIX = {"fm1": "FM-1_199", "smk37": "SMK-37 Pro_99"}   # identity: prefi
 BOARD_DEFS = {"fm1": [], "smk37": ["-DBOARD_SMK37=1"]}
 MODELS = {"pro": "SMK-37 Pro", "elite": "SMK-37 Elite", "mke": "MKE-P37"}   # smk37: one keyboard, three names
 DATA_FAMILY = "DINGHY"              # the SMK store's owner tag (store.h): 1..7 of A-Z 0-9. Your fork: your own
-SCREEN_NAME = "INDUSTRIAL"              # the update loader's screen (FM-1, ldr_screen.c): the name and its colour (RGB565)
+SCREEN_NAME = "MOLESTER"                # the update loader's screen (FM-1, ldr_screen.c): the name and its colour (RGB565)
 SCREEN_COLOUR = 0xFDA2              # lilac, #B48CFF
 PRODUCT = "FM-1_991"                # Dinghy: 99N (OUR_LOADER in the installer wants FM-1_9NN). Your fork: pick your own
 VERSION = None                      # APP_VER for release builds
@@ -331,7 +331,7 @@ def main():
     if a.product:
         PRODUCT = a.product
     elif BOARD == "fm1":
-        PRODUCT = "FM-1_1994"        # Industrial Machine's own identity
+        PRODUCT = "FM-1_1994"        # The tech Bilionaire molester's own identity
     fm1pkg_make.SDK = a.sdk
     for rel, sha in SDK_SHA256.items():          # fail early without the SDK
         if hashlib.sha256(fm1pkg_make.sdk_file(rel)).hexdigest() != sha:
