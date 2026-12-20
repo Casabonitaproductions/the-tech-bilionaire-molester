@@ -7,5 +7,6 @@
   ],
   "image": "docs/card.png",
   "color": "#5DB8FF",
-  "sounds": "CC0: BigSoundBank, OpenGameArt and PhaseForge recordings, processed with EQ and light reverb; voice samples by the author"
+  "sounds": "CC0: BigSoundBank, OpenGameArt and PhaseForge recordings, processed with EQ and light reverb; voice samples by the author",
+  "verify": "hub-eb06c748"
 }
